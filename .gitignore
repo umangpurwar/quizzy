@@ -1,0 +1,12 @@
+node_modules/
+.env
+*.log
+.DS_Store
+dist/
+coverage/
+
+.env
+node_modules
+dist
+.vscode
+.DS_Store
